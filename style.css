@@ -41,7 +41,7 @@ figcaption.label { position:relative; color:#555663; background:var(--paper); pa
 button { border-radius:50%; width:44px; height:44px; border:1px solid var(--line); background:none; cursor:pointer; color:var(--ink) }
 .screen { padding:7%; border-radius:18px; background:#e8dfd4; overflow:hidden; margin-bottom:25px }
 article + article .screen { background:#d9dff2 }
-.cards article:nth-child(3) .screen { background:#cfe8de }
+.cards article:nth-child(3) .screen { background:#e5ddc9 }
 .screen img { border-radius:7px; box-shadow:0 14px 32px #10122a26 }
 details { border-block:1px solid var(--line) }
 summary { cursor:pointer; padding:14px 0; font-weight:700; list-style:none }
