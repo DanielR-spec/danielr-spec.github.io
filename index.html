@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Daniel Reyes — Software &amp; AI Engineer | Bogotá</title>
+  <meta name="description" content="Daniel Reyes, senior software engineer in Bogotá. Explore full-stack projects, generative AI work at IBM, distributed systems at Amadeus and financial software at Nuam.">
+  <meta property="og:title" content="Daniel Reyes — Software &amp; AI Engineer">
+  <meta property="og:description" content="Selected projects, engineering experience and résumé. Bogotá, Colombia.">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="form.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a href="#top" aria-label="Daniel Reyes, home"><img src="mark.svg" width="46" height="46" alt=""></a>
+    <nav aria-label="Portfolio">
+      <a href="#work">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a>
+    </nav>
+    <a class="pill" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <div class="label"><i></i> Bogotá, Colombia</div>
+        <h1>Daniel <br>Reyes<span>.</span></h1>
+        <h2>Software &amp; AI Engineer</h2>
+        <p>I build full-stack applications, distributed services and AI tools that automate the repetitive parts of software development.</p>
+        <div class="actions"><a class="pill primary" href="#work">View projects <span aria-hidden="true">↓</span></a>
+          <a class="text" href="Daniel-Reyes.pdf" download>Download CV <span aria-hidden="true">↧</span></a></div>
+      </div>
+      <figure hidden>
+        <canvas width="960" height="960" aria-hidden="true"></canvas>
+        <figcaption class="label">Fig. 01 &nbsp; / &nbsp; Continuous loop
+          <button type="button" aria-label="Pause animation">Ⅱ</button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="work">
+      <div class="label">01 / Projects</div>
+      <h2>Selected work<span>.</span></h2>
+      <div class="cards">
+        <article>
+          <div class="screen"><img src="coffee.jpg" width="1280" height="800" loading="lazy" alt="Café La Loma coffee storefront"></div>
+          <h3>Café La Loma</h3>
+          <div class="label">React · TypeScript · Supabase</div>
+          <p>A storefront for Colombian coffee, from choosing a roast and bag size to tracking the order after checkout.</p>
+          <details><summary>Inside the checkout</summary>
+            <p>Different bag sizes can draw from the same stock. Checkout reserves inventory, and a Supabase Edge Function creates the Mercado Pago order. A scheduled job checks payment status independently of the browser redirect.</p>
+          </details>
+          <div class="actions"><a class="text" href="https://cafelaloma.co/">Visit store ↗</a><a class="text" href="https://github.com/DanielR-spec/cafe-la-loma" aria-label="GitHub for Café La Loma">GitHub ↗</a></div>
+        </article>
+        <article>
+          <div class="screen"><img src="desk.jpg" width="1280" height="800" loading="lazy" alt="Northstar Paper Desk simulation dashboard"></div>
+          <h3>Northstar Paper Desk</h3>
+          <div class="label">JavaScript · HTML · CSS · Node.js</div>
+          <p>An offline trading simulator for exploring how position limits and fees affect a strategy without risking real money.</p>
+          <details><summary>Inside the simulation</summary>
+            <p>The engine compares 10- and 30-session moving averages on repeatable synthetic prices. It models fractional orders and commissions in memory, and pauses new orders at a drawdown limit. There’s no broker connection.</p>
+          </details>
+          <div class="actions"><a class="text" href="https://danielr-spec.github.io/trading-autopilot/">View dashboard ↗</a><a class="text" href="https://github.com/DanielR-spec/trading-autopilot" aria-label="GitHub for Northstar Paper Desk">GitHub ↗</a></div>
+        </article>
+        <article>
+          <div class="screen"><img src="strength.jpg" width="1280" height="800" loading="lazy" alt="Full Strength workout form with fields for weight, sets and reps"></div>
+          <h3>Full Strength</h3>
+          <div class="label">React · TypeScript · Google Apps Script</div>
+          <p>A mobile-first workout log for strength training. Lifters can reuse their last sets, reps and weights instead of typing them again between sets.</p>
+          <details><summary>Inside the workout log</summary>
+            <p>A Google Apps Script API reads and writes workout entries in Google Sheets. The React app uses that history to suggest exercises and chart changes in weight and training volume with Recharts.</p>
+          </details>
+          <div class="actions"><a class="text" href="https://danielr-spec.github.io/full-strenght/">View app ↗</a><a class="text" href="https://github.com/DanielR-spec/full-strenght" aria-label="GitHub for Full Strength">GitHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="split">
+      <div><div class="label">02 / About</div><h2>How I work<span>.</span></h2></div>
+      <div>
+        <h3>I start with what happens when something goes wrong.</h3>
+        <p>What if a buyer closes the checkout tab? What if an AI assistant needs help from a person? I like turning those questions into explicit checks, clear interfaces and simple recovery paths.</p>
+        <p>My work spans data pipelines, enterprise software and generative AI. Right now I’m interested in how agents can use tools through MCP and ground their answers in retrieved documents.</p>
+        <strong>B.Sc. Systems Engineering</strong><br>Pontificia Universidad Javeriana · March 2023
+      </div>
+    </section>
+    <section id="experience">
+      <div class="label">03 / Career</div><h2>Experience<span>.</span></h2>
+      <article><time>Feb 2026 – Dec 2026</time><h3>Nuam (BVC)</h3><div><strong>Senior Software Engineer</strong><p>Built REST APIs for financial workflows and maintained Spring Boot and React applications. Supported deployments on AWS and Kubernetes.</p></div></article>
+      <article><time>Nov 2024 – Jul 2025</time><h3>Amadeus</h3><div><strong>Software Engineer</strong><p>Helped migrate a monolith to microservices, built Kafka integrations and deployed distributed services on Kubernetes.</p></div></article>
+      <article><time>Jan 2024 – Jul 2024</time><h3>IBM</h3><div><strong>Application Developer</strong><p>Used IBM watsonx to automate code generation and development workflows. Connected Kafka and PostgreSQL for real-time processing.</p></div></article>
+      <article><time>Feb 2023 – Feb 2024</time><h3>Motivy</h3><div><strong>Full Stack Developer</strong><p>Designed ETL pipelines with Lambda, Glue, S3 and Redshift. Automated infrastructure and deployments with Terraform and CircleCI.</p></div></article>
+      <article><time>Jul 2022 – Jan 2023</time><h3>Accenture</h3><div><strong>Data Engineer</strong><p>Built Python and AWS pipelines for batch and real-time data, and deployed containerized workloads on Amazon EKS.</p></div></article>
+    </section>
+    <section id="expertise">
+      <div class="label">04 / Toolkit</div><h2>Technical expertise<span>.</span></h2>
+      <dl>
+        <div><dt>Software engineering</dt><dd>Distributed systems, microservices, event-driven architecture, Kafka</dd></div>
+        <div><dt>Frontend &amp; backend</dt><dd>React, TypeScript, Java, Spring Boot, C#, .NET Core, Python, Flask, PostgreSQL</dd></div>
+        <div><dt>AI engineering</dt><dd>IBM watsonx, generative workflows, automated code generation, PyTorch</dd></div>
+        <div><dt>Cloud &amp; infrastructure</dt><dd>AWS, Azure, IBM Cloud, Docker, Kubernetes, Terraform, CI/CD</dd></div>
+        <div><dt>AI agents &amp; MCP</dt><dd>Exploring agent orchestration and tool integration with Model Context Protocol.</dd></div>
+        <div><dt>LLMs &amp; RAG</dt><dd>Interested in model APIs, vector retrieval and retrieval-augmented generation.</dd></div>
+      </dl>
+    </section>
+    <section id="resume" class="split">
+      <div><div class="label">05 / Résumé</div><h2>My CV<span>.</span></h2></div>
+      <div><p>Four years of engineering experience, education and technical skills on one page.</p><a class="pill primary" href="Daniel-Reyes.pdf" download>Download CV · PDF <span aria-hidden="true">↧</span></a></div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="label">06 / Contact</div><h2>Let’s talk<span>.</span></h2>
+    <div class="actions">
+      <a class="text" href="mailto:danielrey2023@gmail.com">danielrey2023@gmail.com ↗</a>
+      <a class="text" href="https://github.com/DanielR-spec">GitHub ↗</a>
+      <a class="text" href="https://www.linkedin.com/in/daniel-reyes-dr/">LinkedIn ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
